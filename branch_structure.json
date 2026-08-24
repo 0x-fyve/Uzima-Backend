@@ -1,0 +1,33 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "dependabot/npm_and_yarn/eslint-10.8.1",
+    "dependabot/npm_and_yarn/joi-18.2.5",
+    "dependabot/npm_and_yarn/nestjs/core-11.2.1",
+    "dependabot/npm_and_yarn/prettier-3.9.6",
+    "dependabot/npm_and_yarn/sqlite3-6.0.1",
+    "fix-1253-healer-availability-swagger-responses",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "dependabot/npm_and_yarn/eslint-10.8.1": "main",
+    "dependabot/npm_and_yarn/joi-18.2.5": "main",
+    "dependabot/npm_and_yarn/nestjs/core-11.2.1": "main",
+    "dependabot/npm_and_yarn/prettier-3.9.6": "main",
+    "dependabot/npm_and_yarn/sqlite3-6.0.1": "main",
+    "fix-1253-healer-availability-swagger-responses": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "dependabot/npm_and_yarn/eslint-10.8.1",
+    "dependabot/npm_and_yarn/joi-18.2.5",
+    "dependabot/npm_and_yarn/nestjs/core-11.2.1",
+    "dependabot/npm_and_yarn/prettier-3.9.6",
+    "dependabot/npm_and_yarn/sqlite3-6.0.1",
+    "fix-1253-healer-availability-swagger-responses",
+    "origin"
+  ]
+}
